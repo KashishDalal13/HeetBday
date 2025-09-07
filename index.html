@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Adventure 🎂</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Page 1: Welcome -->
+  <section id="page1" class="page active">
+    <div class="center">
+      <h1>Hey Pookiee 🤍</h1>
+      <p>Today is not just any day... it’s your Birthday Adventure! 🎉</p>
+      <button onclick="goToPage(2)">Let’s Begin ✨</button>
+    </div>
+  </section>
+
+  <!-- Page 2: Funny Question -->
+  <section id="page2" class="page">
+    <div class="center">
+      <h2>Do you promise to always tolerate my craziness? 🤪</h2>
+      <div class="btn-group">
+        <button onclick="goToPage(3)">Yes ✅</button>
+        <button id="noBtn">No ❌</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 3: Memories Flip Cards -->
+  <section id="page3" class="page">
+    <h2>✨ Our Favorite Memories ✨</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="front"><img src="images/photo4.jpeg"></div>
+        <div class="back"><p>🏡 Our very first official picture together — at your housewarming.
+It wasn’t just a party, it was the start of countless memories we’d go on to make. Every time I look at this photo, I remember how everything felt new, exciting, and so full of promise — just like our friendship. 💖</p></div>
+      </div>
+      <div class="card">
+        <div class="front"><img src="images/photo6.jpeg"></div>
+        <div class="back"><p>🤝The day you came to my house for the very first time and officially met my family.
+Us din humne bohot masti ki, hasse bhi aur baatein bhi… 💕
+Lekin sabse yaadgaar moment tha tumhara aana, just to say goodbye before I left for Chennai.
+Ek memorable chapter jo hamesha dil ke kareeb rahega. ✨</p></div>
+      </div>
+      <div class="card">
+        <div class="front"><img src="images/photo3.jpeg"></div>
+        <div class="back"><p>📸 This pic is proof of how pookie you are…
+Bas meri har baat maan lena, pose copy karna, aur phir itna pyaar se mujhe dekhna — uff 🥰
+Kabhi kabhi sochti hoon, duniya ka sabse cute moment yahi tha…. 💖</p></div>
+      </div>
+      <div class="card">
+        <div class="front"><img src="images/photo1.jpeg"></div>
+        <div class="back"><p>☕ Our very first café friendship date…
+Pehli baar sirf hum dono saath gaye the, aur sach bolun toh woh din ekdum magical tha ✨
+Long drive, tumhara Pal Pal Dil Ke Paas song dedicate karna mujhe, aur woh cute sa princess treatment jo tumne diya 🥰.</p></div>
+      </div>
+      <div class="card"> 
+        <div class="front"><img src="images/photo2.jpeg"></div>
+        <div class="back"><p>🪞 Our mirror selfie at your new house…
+Tum toh bas apne mirror lights dikhane mein lage the 😂.</p></div>
+      </div>
+      <div class="card"> 
+        <div class="front"><img src="images/photo5.jpeg"></div>
+        <div class="back"><p>🤍 Just look at us — cuteness overload!
+Har baar jab hum aise saath hote hain, lagta hai duniya aur bhi khoobsurat hai. ✨
+Bas ek hi wish hai — yeh dosti ko kabhi nazar na lage. 💕.</p></div>
+      </div>
+<br><br>
+    </div>
+    <button onclick="goToPage(4)">Next Surprise 🎁</button>
+  </section>
+
+  <!-- Page 4: Final Surprise -->
+  <section id="page4" class="page">
+  <div class="final-container">
+
+    <!-- 🎉 Magical Typewriter Message -->
+    <div class="typewriter-box">
+      <h2 id="typewriter"></h2>
+    </div>
+
+    <!-- 🎬 Birthday Video -->
+    <div class="video-box">
+      <video controls poster="images/video-poster.jpg">
+        <source src="video/birthday.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <!-- ✨ Scratch Card -->
+    <div class="scratch-box">
+      <canvas id="scratch"></canvas>
+      <div class="hidden-msg">
+        💌 You’re not just my BestFriend...<br>
+        but you are my Jigar ka Tukda 🫀<br>
+        Happy Birthday Heet Sanghvi 🎉<br>
+        From your one and only, Kashish! 💖
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

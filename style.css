@@ -1,0 +1,172 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* Pages */
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 20px;
+}
+.page.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Buttons */
+button {
+  background: #ff4081;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 25px;
+  margin: 10px;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+}
+button:hover {
+  transform: scale(1.1);
+  background: #e73370;
+}
+
+.btn-group {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Flip Cards Section */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;          /* space between cards */
+  margin-bottom: 40px; /* space below the cards block */
+}
+#page3 button {
+  margin-top: 20px;
+}
+
+/* Individual Card */
+.card {
+  width: 200px;
+  height: 250px;
+  perspective: 1000px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card .front,
+.card .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+.card .front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card .back {
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  transform: rotateY(180deg);
+  font-size: 0.95rem;
+  line-height: 1.3;
+  color: #333;
+}
+.card.flipped {
+  transform: rotateY(180deg);
+}
+.card {
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+}
+
+/* Page 4 – Final Surprise */
+.final-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 30px;
+  min-height: 100vh;
+}
+
+/* Typewriter box */
+.typewriter-box {
+  max-width: 700px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 20px 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* Typewriter text */
+#typewriter {
+  font-size: 1.6rem;
+  color: #ff1f7a;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+/* Video box */
+.video-box video {
+  width: 90%;
+  max-width: 700px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Scratch card */
+.scratch-box {
+  position: relative;
+  width: 340px;
+  height: 200px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(243, 246, 75, 0.25);
+}
+#scratch {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #ffd3b6, #ffb6b9);
+  cursor: pointer;
+}
+.hidden-msg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0; left: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #ff1f7a;
+  line-height: 1.4;
+}
